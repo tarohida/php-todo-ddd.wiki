@@ -1,5 +1,5 @@
 about error.
 
-## Validation Error
+## validation-error
 
-Validation Error.
+Your request parameters didn't validate.
